@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="icon" href="Picture/logo.png">
+
+    <title>Spotify - Web Player: Music for everyone </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="sidebar-nav nav-top">
+                <ul>
+                    <li><a href="#" class="active"><span class="icon"><i class="fa-solid fa-house"></i></span> Home</a></li>
+                    <li><a href="#"><span class="icon"><i class="fa-solid fa-magnifying-glass"></i></span> Search</a></li>
+                </ul>
+            </div>
+
+            <div class="sidebar-nav nav-library">
+                <div class="library-header">
+                    <button class="library-btn"><span class="icon">📚</span> Your Library</button>
+                    <button class="add-btn">+</button>
+                </div>
+                
+                <div class="library-cards">
+                    <div class="action-card">
+                        <h4>Create your first playlist</h4>
+                        <p>It's easy, we'll help you</p>
+                        <button class="badge-btn">Create playlist</button>
+                    </div>
+                    <div class="action-card">
+                        <h4>Let's find some podcasts to follow</h4>
+                        <p>We'll keep you updated on new episodes</p>
+                        <button class="badge-btn">Browse podcasts</button>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <nav class="topbar">
+                <div class="nav-arrows">
+                    <button class="arrow-btn">❮</button>
+                    <button class="arrow-btn">❯</button>
+                </div>
+                <div class="nav-actions">
+                    <button class="premium-btn">Explore Premium</button>
+                    <button class="install-btn">⭳ Install App</button>
+                    <button class="profile-btn">👤</button>
+                </div>
+            </nav>
+
+            <div class="content-scrollable">
+                <section class="shelf">
+                    <h2>Recently Played</h2>
+                    <div class="card-grid">
+                        <div class="music-card">
+                            <img src="Picture/Top 50.png" alt="Top 50 Global">
+                            <button class="play-hover-btn">▶</button>
+                            <h4>Top 50 - Global</h4>
+                            <p>Your daily update of the most played tracks right now.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="shelf">
+                    <h2>Trending now near you</h2>
+                    <div class="card-grid">
+                        <div class="music-card">
+                            <img src="Picture/hot.png" alt="Hot Hits">
+                            <button class="play-hover-btn">▶</button>
+                            <h4>Hot Hits</h4>
+                            <p>The hottest tracks right now.</p>
+                        </div>
+                        <div class="music-card">
+                            <img src="Picture/pop mix.png" alt="Pop Mix">
+                            <button class="play-hover-btn">▶</button>
+                            <h4>Pop Mix</h4>
+                            <p>All your favorite pop hits.</p>
+                        </div>
+                        <div class="music-card">
+                            <img src="Picture/chill vibes.png" alt="Chill Vibes">
+                            <button class="play-hover-btn">▶</button>
+                            <h4>Chill Vibes</h4>
+                            <p>Kick back to the best new and recent chill tunes.</p>
+                        </div>
+                        <div class="music-card">
+                            <img src="Picture/bollywood rck.png" alt="Rock Bollywood">
+                            <button class="play-hover-btn">▶</button>
+                            <h4>Rock Bollywood</h4>
+                            <p>Rock legends & epic songs.</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+
+        <footer class="player">
+            <div class="player-left">
+                </div>
+            
+            <div class="player-center">
+                <div class="player-controls">
+                    <button class="control-btn">⏮</button>
+                    <button class="play-btn">▶</button>
+                    <button class="control-btn">⏭</button>
+                </div>
+                <div class="playback-bar">
+                    <span class="time">1:12</span>
+                    <div class="progress-container">
+                        <div class="progress-bg">
+                            <div class="progress-current"></div>
+                        </div>
+                    </div>
+                    <span class="time">3:33</span>
+                </div>
+            </div>
+
+            <div class="player-right">
+                 </div>
+        </footer>
+    </div>
+</body>
+</html>
